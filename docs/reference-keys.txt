@@ -1,0 +1,7 @@
+sobre-mí
+proyectos-universitarios
+análisis-exploratorio-de-datos-eda
+estadística-inferencial
+métodos-estadísticos
+inteligencia-artificial
+ejercicios-estadística-matemática
